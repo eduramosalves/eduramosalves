@@ -88,7 +88,7 @@ The problem shape hasn't changed, only the data: anomaly and pattern detection a
 | NGS Sequencing by Nanopore Technology (MinION) | Workshop, theory and practice | 2023 |
 | Scientific Research Methodology (40h) | Fundação Oswaldo Cruz (Fiocruz) | 2023 |
 | Tutorial Education Program (PET) | Brazilian Ministry of Education (MEC) | 2023 |
-| English B2 (CEFR) | British Council | — |
+| English B2 (CEFR) | British Council | 2026 |
 
 <p align="center"><sub>🇧🇷 Based in Bahia, Brazil · open to remote / relocation</sub></p>
 
