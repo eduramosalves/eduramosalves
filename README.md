@@ -1,7 +1,7 @@
 <h1 align="center">Eduardo Ramos Alves</h1>
 
 <p align="center">
-  <b>Data · Fraud · Payments</b> — Data Analyst, Fraud Strategy &amp; Data Science<br>
+  <b>Data · Fraud · Payments</b> — Fraud Analyst Intern at InComm Payments · Data Analysis &amp; Data Science<br>
   <i>Detecting anomalous patterns at scale — the same analytical muscle as genomic surveillance, pointed at transactions instead of pathogens.</i>
 </p>
 
@@ -13,15 +13,22 @@
 
 ---
 
+![fraud](https://img.shields.io/static/v1?label=&message=fraud:&color=111&style=flat-square)
+![accertify](https://img.shields.io/static/v1?label=&message=Accertify&color=36465D&style=flat-square)
+![splunk](https://img.shields.io/static/v1?label=&message=Splunk&color=36465D&style=flat-square)
+![servicenow](https://img.shields.io/static/v1?label=&message=ServiceNow&color=36465D&style=flat-square)
+![azure-devops](https://img.shields.io/static/v1?label=&message=Azure%20DevOps&color=36465D&style=flat-square)
+
 ![data](https://img.shields.io/static/v1?label=&message=data:&color=111&style=flat-square)
 ![sql-server](https://img.shields.io/static/v1?label=&message=SQL%20Server%20%2F%20T-SQL&color=36465D&style=flat-square)
-![power-bi](https://img.shields.io/static/v1?label=&message=Power%20BI&color=36465D&style=flat-square)
 ![excel](https://img.shields.io/static/v1?label=&message=Excel&color=36465D&style=flat-square)
+![power-bi](https://img.shields.io/static/v1?label=&message=Power%20BI&color=36465D&style=flat-square)
 
 ![code](https://img.shields.io/static/v1?label=&message=code:&color=111&style=flat-square)
 ![python](https://img.shields.io/static/v1?label=&message=Python&color=36465D&style=flat-square)
 ![r](https://img.shields.io/static/v1?label=&message=R&color=36465D&style=flat-square)
 ![pandas](https://img.shields.io/static/v1?label=&message=pandas&color=36465D&style=flat-square)
+![polars](https://img.shields.io/static/v1?label=&message=Polars&color=36465D&style=flat-square)
 ![scikit-learn](https://img.shields.io/static/v1?label=&message=scikit-learn&color=36465D&style=flat-square)
 
 ![genai](https://img.shields.io/static/v1?label=&message=genai:&color=111&style=flat-square)
@@ -37,11 +44,17 @@
 
 | Position | Organization | Field | Period |
 | --- | --- | --- | --- |
-| **Intern Analyst, Fraud Strategies** | **[InComm Payments](https://www.incomm.com/)** | **Fraud strategy, transaction data, T-SQL, Power BI** | **2026 — present** |
+| **Fraud Analyst Intern** | **[InComm Payments](https://www.incomm.com/)** | **Fraud rule implementation (Accertify), merchant alerts, Splunk, T-SQL** | **Jul 2026 — present** |
+| Member, Bioinformatics &amp; Molecular Epidemiology group | Microsphere Research (MSR) | Bioinformatics, molecular epidemiology | 2025 — present |
 | Research Scholar (CNPq) | NUPI / EBMSP | Genomic surveillance, Excel, statistics | 2022 — 2024 |
 | Scholar → Coordinator | PET Biomedicine (MEC) | Led a 16-person team | 2021 — 2023 |
 
-At InComm I work inside the Fraud Strategies team: transaction-level analysis in SQL Server (aggregation, window functions for classification within groups, joins, data-quality checks), fraud detection and prevention strategy, and Power BI dashboards for fraud monitoring.
+At InComm I'm on the Fraud Implementation team, working on fraud prevention for the merchant portfolio:
+
+- implementing and validating merchant fraud rules in Accertify (velocity and volume thresholds, temporary and indefinite shutdowns, location- and terminal-level restrictions), from shadow-mode testing to production deployment and post-implementation validation;
+- investigating merchant alerts and transaction activity with Splunk log queries, SQL and merchant master data, and building Splunk dashboards for fraud monitoring;
+- analyzing transaction data in SQL Server (T-SQL: aggregation, window functions for classification within groups, joins, data-quality checks);
+- managing service requests end to end in ServiceNow, tracking rule work in Azure DevOps, and writing implementation procedures for the team.
 
 ### Background — proof of method
 
@@ -57,12 +70,11 @@ The problem shape hasn't changed, only the data: anomaly and pattern detection a
 | Post-grad, **Data Science Applied to Healthcare** (444h) | PUC Minas | Completed Apr 2026 |
 | BSc, **Biomedicine** (GPA 9.13/10) | EBMSP | Completed Dec 2024 |
 
-Member of the **Micro Sphere Research (MSR)** group since 2025, in bioinformatics and epidemiology.
-
 ### Projects
 
 **[genai-biomedical-nlp](https://github.com/eduramosalves/genai-biomedical-nlp)** — an end-to-end GenAI + NLP pipeline over PubMed literature (arbovirus surveillance): collection via NCBI Entrez → zero-shot classification + biomedical NER (Hugging Face) → LLM summarization → validation against a hand-labeled holdout. MIT, runs free on Colab.
 
+- **[arbovirus-surveillance-brazil-r](https://github.com/eduramosalves/arbovirus-surveillance-brazil-r)** — reproducible R pipeline for Dengue, Chikungunya and Zika surveillance across Brazil's 27 states, monthly, 2016–2026: from raw SINAN, INMET and IBGE files to statistics and publication figures in one script.
 - **[variantscribe](https://github.com/eduramosalves/variantscribe)** — agentic clinical variant interpretation: drafts ACMG/AMP classifications with cited evidence, designed to be evaluated against ClinVar gold labels. RAG + LLM eval + LLMOps.
 - **[dual-agent-review](https://github.com/eduramosalves/dual-agent-review)** — cross-agent code review: Claude Code and Gemini CLI audit each other, the human decides.
 
@@ -71,10 +83,12 @@ Member of the **Micro Sphere Research (MSR)** group since 2025, in bioinformatic
 | Certification | Institution | Year |
 | --- | --- | --- |
 | Bioinformatics Summer Course (80h) | Universidade de São Paulo (USP) | 2026 |
+| Python and Pandas courses | Codefinity | 2025 |
 | Tropical and Neglected Infectious Diseases — One Health (80h) | EBMSP | 2024 |
 | NGS Sequencing by Nanopore Technology (MinION) | Workshop, theory and practice | 2023 |
 | Scientific Research Methodology (40h) | Fundação Oswaldo Cruz (Fiocruz) | 2023 |
 | Tutorial Education Program (PET) | Brazilian Ministry of Education (MEC) | 2023 |
+| English B2 (CEFR) | British Council | — |
 
 <p align="center"><sub>🇧🇷 Based in Bahia, Brazil · open to remote / relocation</sub></p>
 
