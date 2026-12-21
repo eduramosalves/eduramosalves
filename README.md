@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/eduardo-alves-418757227">LinkedIn</a> ·
-  <a href="https://lattes.cnpq.br/3730644469303118">Lattes</a> ·
   <a href="mailto:eduardoramosalves23@gmail.com">Email</a>
 </p>
 
