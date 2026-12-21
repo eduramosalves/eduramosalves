@@ -22,6 +22,7 @@
 ![sql-server](https://img.shields.io/static/v1?label=&message=SQL%20Server%20%2F%20T-SQL&color=36465D&style=flat-square)
 ![excel](https://img.shields.io/static/v1?label=&message=Excel&color=36465D&style=flat-square)
 ![power-bi](https://img.shields.io/static/v1?label=&message=Power%20BI&color=36465D&style=flat-square)
+![pentaho](https://img.shields.io/static/v1?label=&message=Pentaho%20PDI&color=36465D&style=flat-square)
 
 ![code](https://img.shields.io/static/v1?label=&message=code:&color=111&style=flat-square)
 ![python](https://img.shields.io/static/v1?label=&message=Python&color=36465D&style=flat-square)
@@ -29,6 +30,10 @@
 ![pandas](https://img.shields.io/static/v1?label=&message=pandas&color=36465D&style=flat-square)
 ![polars](https://img.shields.io/static/v1?label=&message=Polars&color=36465D&style=flat-square)
 ![scikit-learn](https://img.shields.io/static/v1?label=&message=scikit-learn&color=36465D&style=flat-square)
+![xgboost](https://img.shields.io/static/v1?label=&message=XGBoost&color=36465D&style=flat-square)
+![shap](https://img.shields.io/static/v1?label=&message=SHAP&color=36465D&style=flat-square)
+![statsmodels](https://img.shields.io/static/v1?label=&message=statsmodels&color=36465D&style=flat-square)
+![keras-tensorflow](https://img.shields.io/static/v1?label=&message=Keras%20%2F%20TensorFlow&color=36465D&style=flat-square)
 
 ![genai](https://img.shields.io/static/v1?label=&message=genai:&color=111&style=flat-square)
 ![hugging-face](https://img.shields.io/static/v1?label=&message=Hugging%20Face&color=36465D&style=flat-square)
@@ -38,6 +43,7 @@
 ![git](https://img.shields.io/static/v1?label=&message=Git&color=36465D&style=flat-square)
 ![aws](https://img.shields.io/static/v1?label=&message=AWS&color=36465D&style=flat-square)
 ![jupyter](https://img.shields.io/static/v1?label=&message=Jupyter&color=36465D&style=flat-square)
+![linux](https://img.shields.io/static/v1?label=&message=Linux%20%28in%20progress%29&color=36465D&style=flat-square)
 
 ### Experience
 
@@ -61,6 +67,11 @@ I came to fraud analytics from genomic disease surveillance. As a CNPq research 
 
 The problem shape hasn't changed, only the data: anomaly and pattern detection at scale.
 
+### Research
+
+- **Undergraduate thesis (TCC, 9.80/10, Nov 2024)** — morbidity-mortality profile of Dengue in Bahia, 2013–2024, from public health information systems (DATASUS/SINAN).
+- **XXI Scientific Initiation Conference / PIBIC, EBMSP (2023)** — presented the CNPq-funded project on arbovirus genomic surveillance between Angola and Brazil.
+
 ### Education
 
 | Program | Institution | Status |
@@ -69,12 +80,16 @@ The problem shape hasn't changed, only the data: anomaly and pattern detection a
 | Post-grad, **Data Science Applied to Healthcare** (444h) | PUC Minas | Completed Apr 2026 |
 | BSc, **Biomedicine** (GPA 9.13/10) | EBMSP | Completed Dec 2024 |
 
+<details>
+<summary>Data Science post-grad coursework (PUC Minas)</summary>
+
+Machine Learning Applied to Healthcare · Neural Networks and Deep Learning · Python for Data Science · Data Governance · Data Preparation and Integration · Data Discovery and Analytics · Biomedical Image Processing and Analysis · Time Series · Sampling Techniques and Regression Models · General Statistics · Data Science in Epidemiology · Data Science in Health Regulation and Auditing · Health Economics and Economic Evaluation · Healthcare Management and Compliance
+
+</details>
+
 ### Projects
 
-**[genai-biomedical-nlp](https://github.com/eduramosalves/genai-biomedical-nlp)** — an end-to-end GenAI + NLP pipeline over PubMed literature (arbovirus surveillance): collection via NCBI Entrez → zero-shot classification + biomedical NER (Hugging Face) → LLM summarization → validation against a hand-labeled holdout. MIT, runs free on Colab.
-
 - **[arbovirus-surveillance-brazil-r](https://github.com/eduramosalves/arbovirus-surveillance-brazil-r)** — reproducible R pipeline for Dengue, Chikungunya and Zika surveillance across Brazil's 27 states, monthly, 2016–2026: from raw SINAN, INMET and IBGE files to statistics and publication figures in one script.
-- **[variantscribe](https://github.com/eduramosalves/variantscribe)** — agentic clinical variant interpretation: drafts ACMG/AMP classifications with cited evidence, designed to be evaluated against ClinVar gold labels. RAG + LLM eval + LLMOps.
 - **[dual-agent-review](https://github.com/eduramosalves/dual-agent-review)** — cross-agent code review: Claude Code and Gemini CLI audit each other, the human decides.
 
 ### Certifications
@@ -89,7 +104,7 @@ The problem shape hasn't changed, only the data: anomaly and pattern detection a
 | Tutorial Education Program (PET) | Brazilian Ministry of Education (MEC) | 2023 |
 | English B2 (CEFR) | British Council | 2026 |
 
-<p align="center"><sub>🇧🇷 Based in Bahia, Brazil · open to remote / relocation</sub></p>
+<p align="center"><sub>🇧🇷 Based in Bahia, Brazil · open to remote · available to relocate wherever the role requires residence</sub></p>
 
 ---
 
