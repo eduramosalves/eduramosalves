@@ -57,6 +57,7 @@ At InComm I'm on the Fraud Implementation team, working on fraud prevention for 
 
 - implementing and validating merchant fraud rules in Accertify (velocity and volume thresholds, temporary and indefinite shutdowns, location- and terminal-level restrictions), from shadow-mode testing to production deployment and post-implementation validation;
 - investigating merchant alerts and transaction activity with Splunk log queries, SQL and merchant master data, and building Splunk dashboards for fraud monitoring;
+- building Python (Polars) pipelines that aggregate, reconcile and validate hundreds of millions of merchant records;
 - analyzing transaction data in SQL Server (T-SQL: aggregation, window functions for classification within groups, joins, data-quality checks);
 - managing service requests end to end in ServiceNow, tracking rule work in Azure DevOps, and writing implementation procedures for the team.
 
