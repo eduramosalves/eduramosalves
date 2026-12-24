@@ -21,7 +21,6 @@
 ![data](https://img.shields.io/static/v1?label=&message=data:&color=111&style=flat-square)
 ![sql-server](https://img.shields.io/static/v1?label=&message=SQL%20Server%20%2F%20T-SQL&color=36465D&style=flat-square)
 ![excel](https://img.shields.io/static/v1?label=&message=Excel&color=36465D&style=flat-square)
-![power-bi](https://img.shields.io/static/v1?label=&message=Power%20BI&color=36465D&style=flat-square)
 ![pentaho](https://img.shields.io/static/v1?label=&message=Pentaho%20PDI&color=36465D&style=flat-square)
 
 ![code](https://img.shields.io/static/v1?label=&message=code:&color=111&style=flat-square)
@@ -60,6 +59,12 @@ At InComm I'm on the Fraud Implementation team, working on fraud prevention for 
 - investigating merchant alerts and transaction activity with Splunk log queries, SQL and merchant master data, and building Splunk dashboards for fraud monitoring;
 - analyzing transaction data in SQL Server (T-SQL: aggregation, window functions for classification within groups, joins, data-quality checks);
 - managing service requests end to end in ServiceNow, tracking rule work in Azure DevOps, and writing implementation procedures for the team.
+
+### How I work
+
+- **Problem first:** turn an open business question into hypotheses that data can reject.
+- **Dashboards for decisions:** fraud monitoring in Splunk, and research data reports from my genomic surveillance work.
+- **GenAI in practice:** I build with AI agents and keep the final call human, as in [dual-agent-review](https://github.com/eduramosalves/dual-agent-review).
 
 ### Background — proof of method
 
