@@ -1,7 +1,7 @@
 <h1 align="center">Eduardo Ramos Alves</h1>
 
 <p align="center">
-  <b>Data · Fraud · Payments</b> — Fraud Analyst Intern at InComm Payments · Data Analysis &amp; Data Science<br>
+  <b>Biomedical Scientist | Data Science &amp; Bioinformatics</b> — Fraud Analyst Intern at InComm Payments<br>
   <i>Detecting anomalous patterns at scale — the same analytical muscle as genomic surveillance, pointed at transactions instead of pathogens.</i>
 </p>
 
@@ -36,7 +36,6 @@
 
 ![genai](https://img.shields.io/static/v1?label=&message=genai:&color=111&style=flat-square)
 ![hugging-face](https://img.shields.io/static/v1?label=&message=Hugging%20Face&color=36465D&style=flat-square)
-![langgraph](https://img.shields.io/static/v1?label=&message=LangGraph&color=36465D&style=flat-square)
 
 ![infra](https://img.shields.io/static/v1?label=&message=infra:&color=111&style=flat-square)
 ![git](https://img.shields.io/static/v1?label=&message=Git&color=36465D&style=flat-square)
@@ -57,7 +56,7 @@ At InComm I'm on the Fraud Implementation team, working on fraud prevention for 
 
 - implementing and validating merchant fraud rules in Accertify (velocity and volume thresholds, temporary and indefinite shutdowns, location- and terminal-level restrictions), from shadow-mode testing to production deployment and post-implementation validation;
 - investigating merchant alerts and transaction activity with Splunk log queries, SQL and merchant master data, and building Splunk dashboards for fraud monitoring;
-- building Python (Polars) pipelines that aggregate, reconcile and validate hundreds of millions of merchant records;
+- aggregating, reconciling and validating hundreds of millions of merchant records with a Python (Polars) pipeline, built as a one-month internal project (Oct–Nov 2026);
 - analyzing transaction data in SQL Server (T-SQL: aggregation, window functions for classification within groups, joins, data-quality checks);
 - managing service requests end to end in ServiceNow, tracking rule work in Azure DevOps, and writing implementation procedures for the team.
 
@@ -100,6 +99,7 @@ Machine Learning Applied to Healthcare · Neural Networks and Deep Learning · P
   - **Built for sensitive data:** only synthetic data so far, but designed for health data of minors (LGPD): multi-organization isolation with Postgres Row-Level Security, role-based access (administration, clinical coordination, each specialty, family), invite-only accounts, session timeout, encrypted on-device drafts, a threat model and cross-organization isolation tests.
   - **Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zod, next-intl · Supabase (Postgres, Row-Level Security, Auth, SQL functions and migrations) · Cloudflare Workers (OpenNext, Wrangler) · Vitest (unit and integration), axe-core (accessibility), GitHub Actions CI · Docker (local Supabase) · deterministic synthetic-data generator · AI-assisted development with Claude Code.
 - **[arbovirus-surveillance-brazil-r](https://github.com/eduramosalves/arbovirus-surveillance-brazil-r)** — reproducible R pipeline for Dengue, Chikungunya and Zika surveillance across Brazil's 27 states, monthly, 2016–2026: from raw SINAN, INMET and IBGE files to statistics and publication figures in one script.
+- **Biomedical Literature Intelligence** (2026) — GenAI + NLP over PubMed in the arbovirus-surveillance domain: zero-shot topic classification, biomedical named-entity recognition, abstractive summarization and evaluation against a hand-labeled holdout.
 - **[dual-agent-review](https://github.com/eduramosalves/dual-agent-review)** — cross-agent code review: Claude Code and Gemini CLI audit each other, the human decides.
 
 ### Certifications
@@ -109,7 +109,7 @@ Machine Learning Applied to Healthcare · Neural Networks and Deep Learning · P
 | Bioinformatics Summer Course (80h) | Universidade de São Paulo (USP) | 2026 |
 | Python and Pandas courses | Codefinity | 2025 |
 | Tropical and Neglected Infectious Diseases — One Health (80h) | EBMSP | 2024 |
-| NGS Sequencing by Nanopore Technology (MinION) | Workshop, theory and practice | 2023 |
+| NGS Sequencing by Nanopore Technology (MinION) | EBMSP (workshop, theory and practice) | 2023 |
 | Scientific Research Methodology (40h) | Fundação Oswaldo Cruz (Fiocruz) | 2023 |
 | Tutorial Education Program (PET) | Brazilian Ministry of Education (MEC) | 2023 |
 | English B2 (CEFR) | British Council | 2026 |
